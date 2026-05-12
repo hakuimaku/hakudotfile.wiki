@@ -17,6 +17,7 @@
 - Use scroll mouse to change volume/brightness value
 - On Brightness module, left-click to enable hyprsunset and right-click to disable it
 - On Volume module, left-click to Mute, right-click to open pavucontrol
+- Click on Clock to open Haku Menu
 
 ### Useful Tips
 - SUPER + TAB or press module clock on waybar or type "quick_settings" in kitty to open Haku Menu :p
