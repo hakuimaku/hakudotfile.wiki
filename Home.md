@@ -8,9 +8,9 @@
 - **Themes:** Located at `~/.themes`
 - **User scripts** are stored in `~/.local/bin`
 - **Fastfetch logo** files are stored in `~/Documents`
-- **Wallpaper** stored in ~/Pictures/Wallpapers
-- **Lively wallpaper** stored in ~/Videos/Wallpapers
-> Create folder Preview (~/Videos/Wallpapers/Preview) and add image .jpg/.png (same name with video) to appear thumbnail in rofi select menu if you want to use lively wallpaper
+- **Wallpaper** stored in `~/Pictures/Wallpapers`
+- **Lively wallpaper** stored in `~/Videos/Wallpapers`
+> Create folder Preview `~/Videos/Wallpapers/Preview` and add image .jpg/.png (same name with video) to appear thumbnail in rofi select menu if you want to use lively wallpaper
 
 ### Waybar
 - To enable module Clock, go to waybar config file and change your timezone, locale.gen
