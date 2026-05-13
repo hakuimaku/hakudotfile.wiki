@@ -1,4 +1,3 @@
-# Haku Space Wiki
 
 ### ⚠️ If you are using my dotfiles for your main desktop, please read the following important note:
 Important note for configuration files (waybar, kitty, hyprlock, rofi, swaync): make sure to synchronize your edits with their corresponding **.in** files (e.g., `kitty.conf` == `kitty.conf.in`).
