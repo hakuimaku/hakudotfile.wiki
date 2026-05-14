@@ -11,16 +11,7 @@
 ---
 
 # ✨ Get Started
-## 1) Downgrade hyprland
-- Because this dotfile was made from hyprland 0.54.3, so we need to downgrade version of hyprland manually
-- Type in terminal:
-``` bash
-sudo downgrade hyprland
-```
-- Select 0.54.3 version and enter, add hyprland into ignorepkg too
-- Reboot to apply
-
-## 2) Use Cava
+## 1) Use Cava
 - You should config pipewire to use my cava config
 - Or you just change in file config (read cava wiki for more method):
 ```
@@ -28,7 +19,7 @@ sudo downgrade hyprland
 method = pipewire <--- here
 ```
 
-## 3) Choose Theme, Icon (by GTK Setting)
+## 2) Choose Theme, Icon (by GTK Setting)
 - Select GTK Setting in Rofi menu (SUPER + R)
 - To choose theme, icon, mouse,... for gtk app
 - If you want to config style more rounding for nemo. Here I've quick setup for newbie:
@@ -48,7 +39,7 @@ And paste this:
 }
 ```
 
-## 4) Select Global Font
+## 3) Select Global Font
 - I've made a feature for change waybar, swaync, rofi, hyprlock and kitty font
 - Go to `~/.config/hypr/env.conf` to change it
 - Type `updatetheme` in terminal to apply
