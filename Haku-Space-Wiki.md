@@ -32,14 +32,11 @@
 ---
 
 ### Useful Tips
-- SUPER + TAB or press module clock on waybar or type "quick_settings" in kitty to open Haku Menu :p
 - Type "haku", "hakunet" in terminal to open Haku Space at workspace 1, use clear argument to clear them (e.g: "haku clear")
-- SUPER + Y to change wallpaper
-- SUPER SHIFT + Y to change lively wallpaper (Video)
 - In Haku Space (which open by SUPER + TAB). You can change rofi "app to open" by Setting at the end of list
-- Edit `hyprland.conf` for window rules and general settings
-- Modify `keybinding.conf` for keyboard shortcuts
 - Cava under waybar will automatically close when focus fullscreen (maximize)
+
+> If you have a question, please express your issue in Discussions
 
 ---
 Hope these are useful for you :)
