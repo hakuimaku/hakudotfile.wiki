@@ -35,8 +35,8 @@ method = pipewire <--- here
 ```
 
 ## 4) Choose Theme, Icon (by GTK Setting)
-- Select GTK Settinhg in rofi menu (SUPER + R)
-- To choose theme, icon, mouse, font,... for gtk app
+- Select GTK Setting in Rofi menu (SUPER + R)
+- To choose theme, icon, mouse,... for gtk app
 - If you want to config style more rounding for nemo. Here I've quick setup for newbie:
 ```
 mkdir -p ~/.config/gtk-3.0
